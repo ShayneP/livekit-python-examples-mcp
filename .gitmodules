@@ -1,3 +1,4 @@
 [submodule "python-agents-examples"]
 	path = python-agents-examples
 	url = git@github.com:livekit-examples/python-agents-examples.git
+	branch = ShayneP/prototype-frontend
